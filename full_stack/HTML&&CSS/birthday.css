@@ -1,0 +1,73 @@
+.orbitron-color {
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal; 
+}
+
+.happy-monkey-regular {
+    font-family: "Happy Monkey", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body{
+    font-family: "Happy Monkey", system-ui;
+    margin: 0;
+    background-color: rgb(125, 198, 198);
+    text-align: center;
+}
+#vm{
+    width: 180px;
+    height: 150px;
+
+    border-radius:100%;
+}
+
+.txt{
+    background-color: rgb(227, 220, 245);
+    width: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 3px;
+}
+
+.txtt {
+    background-color: rgb(227, 220, 245);
+    width: 150px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 3px;
+}
+
+.wt{
+    margin-top: 20px;
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: white;
+}
+.wtt {
+    font-size: 15px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.img{
+    background-image: url(gift-cover.jpg);
+    background-size: cover;
+    margin-right: auto;
+    margin-left: auto;
+    width: 400px;
+    height: 400px;
+    margin-bottom: 30px;
+    border: 5px solid white;
+}
+
+.gif{
+    font-size: 20px;
+}
+
+.img:hover{
+    background-image: url(vamshi.jpg);
+    background-size: cover;
+}

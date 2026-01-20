@@ -1,0 +1,71 @@
+body{
+    margin: 0;
+    text-align: center;
+    background-color: antiquewhite;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+}
+.head{
+    background:url(images/intro.jpg);
+    background-size: cover;
+    background-color: red;
+    width: 100%;
+    height: 250px;
+    margin-bottom: 0;
+}
+
+.name{
+    margin-top: 7px;
+    font-size: 20px;
+    margin-bottom: 0;
+    background-color: antiquewhite;
+}
+
+h2{
+    text-align: center;
+}
+
+.info{
+    display: flex;
+    justify-content: space-around;
+    height: 300px;
+    padding: 7px;
+    background-color: antiquewhite;
+}
+.im{
+    border: 2px solid black;
+    width: 150px;
+    height: 150px;
+    border-radius: 20%;
+}
+.one{
+    padding: 20px;
+}
+.two {
+    padding: 20px;
+}
+.three {
+    padding: 20px;
+}
+
+.vm{
+    width:130px;
+    height: 130px;
+    background-color:bisque
+}
+
+.guide{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 2px solid black;
+    background-color: antiquewhite;
+    padding: 28px;
+}
+
+p{
+    text-align: center;
+    width: 100%;
+}

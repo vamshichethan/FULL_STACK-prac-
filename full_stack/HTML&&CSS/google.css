@@ -1,0 +1,33 @@
+
+img{
+    margin-top: 200px;
+    margin-left: 150px;
+    width: 300px;
+    display: block;
+    margin-bottom: 30px;
+}
+input{
+    width: 400px;
+    height: 40px;
+    margin-left: 100px;
+    border-radius: 20px;
+    display: block;
+    border: 1px solid black;
+}
+/* 
+.buttons{
+    margin-left: 180px;
+} */
+ .buttons{
+    display: flex;
+    justify-content: center;
+    border: none;
+ }
+button{
+    margin-top: 40px;
+    margin-right: 20px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+
+}
