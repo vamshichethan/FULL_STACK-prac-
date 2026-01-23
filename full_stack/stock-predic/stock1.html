@@ -1,0 +1,42 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stock Report Generator</title>
+    <link rel="stylesheet" href="stock1.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>📈 Stock Report Generator</h1>
+
+
+        <div class="form">
+            <label for="symbol">Stock Symbol</label>
+            <input type="text" id="symbol" placeholder="Example: AAPL, TSLA, INFY" />
+
+
+            <label for="price">Current Price</label>
+            <input type="number" id="price" placeholder="Enter current price" />
+
+
+            <label for="change">Today's Change (%)</label>
+            <input type="number" id="change" placeholder="Example: 2.5 or -1.2" />
+
+
+            <button id="generateBtn">Generate Report</button>
+        </div>
+
+
+        <div class="report" id="reportBox">
+            <h2>📄 Stock Report</h2>
+            <p id="reportText">Fill the details and click "Generate Report"</p>
+        </div>
+    </div>
+
+
+    <script src="stock1.js"></script>
+</body>
+
+</html>
